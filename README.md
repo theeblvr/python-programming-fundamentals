@@ -30,6 +30,8 @@ Through these exercises, I am developing my understanding of:
 | 7 | [Bill Splitter](Build-a-Bill-Splitter.py) | Practice arithmetic operations and splitting expenses |
 | 8 | [Kitchen Inventory Tracker](Build-a-Kitchen-Inventory-Tracker.py) | Work with inventory information and stock tracking |
 | 9 | [Apply Discount Function](Build-an-Apply-Discount-Function.py) | Calculate discounted prices using functions and input validation |
+| 10 | [Caesar Cipher](Build-a-Caesar-Cipher.py) | Encrypt and decrypt text using alphabet shifts and character translation |
+| 11 | [RPG Character](Build-an-RPG-Character.py) | Validate character names and stats, then display a character profile |
 
 Each exercise is saved as a separate Python file, making it easy to explore the solutions individually.
 
@@ -67,8 +69,11 @@ Make sure Python is installed on your computer.
 ## Learning Progress
 
 - [x] Started the Python Programming Fundamentals course
-- [x] Completed and uploaded the first set of exercises
-- [x] Practiced Python through hands-on coding challenges
+- [x] Completed 11 Python exercises and projects
+- [x] Practiced variables, data types, conditionals, and functions
+- [x] Built reusable functions with input validation and formatted output
+- [x] Practiced working with strings, character translation, arithmetic, and collections
+- [x] Used Git and GitHub to track and publish completed exercises
 - [ ] Continue adding exercises and projects
 
 ## Purpose
